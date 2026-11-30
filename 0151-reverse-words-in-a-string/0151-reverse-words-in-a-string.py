@@ -1,5 +1,4 @@
 class Solution:
     def reverseWords(self, s: str) -> str:
-        a=s.split()
-        return " ".join(a[::-1])
-        
+        s=s.split()
+        return " ".join(s[::-1])
