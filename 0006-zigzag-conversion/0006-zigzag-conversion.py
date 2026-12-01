@@ -1,28 +1,15 @@
 class Solution:
     def convert(self, s: str, numRows: int) -> str:
-        res=""
-        if numRows>len(s) or numRows==1:
+        if numRows==1 or numRows>len(s):
             return s
-        temp=[""]*numRows
-        print(temp)
-
-        go_up=False
-        idx=0
+        mat=[""]*numRows
+        going_down=False
+        current_row=0
+        print(mat)
         for i in range(len(s)):
-            if go_up==False:
-                
-                temp[idx]+=s[i]
-                idx+=1
-                if idx==numRows-1:
-                    go_up=not go_up
-            else:
-                
-                temp[idx]+=s[i]
-                idx-=1
-                if idx==0:
-                    go_up=not go_up
-            
-        print(temp)
-
-        return "".join(temp)
+            if current_row==0 or current_row==numRows-1:
+                going_down=not going_down
+            mat[current_row]+=s[i]
+            current_row +=1 if going_down else -1
+        return "".join(mat)
         
