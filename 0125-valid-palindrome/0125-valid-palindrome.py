@@ -1,9 +1,9 @@
 class Solution:
     def isPalindrome(self, s: str) -> bool:
-        ans=""
-
+        res=[]
         for i in s:
             if i.isalnum():
-                ans+=i.lower()
-        return ans==ans[::-1]
+                res.append(i.lower())
+        print(res)
+        return res==res[::-1]
         
