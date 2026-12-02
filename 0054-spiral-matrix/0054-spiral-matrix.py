@@ -2,7 +2,7 @@ class Solution:
     def spiralOrder(self, matrix: list[list[int]]) -> list[int]:
         m,n=len(matrix),len(matrix[0])
         top,bottom=0,m-1
-        right,left=0,n-1
+        left,right=0,n-1
         res=[]
         while top<=bottom and left<=right:
             for j in range(left,right+1):
