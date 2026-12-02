@@ -1,6 +1,6 @@
 class Solution:
     def minSubArrayLen(self, target: int, nums: list[int]) -> int:
-        nums.sort()
+   
         left=0
         temp=0
         length=float("inf")
@@ -10,6 +10,6 @@ class Solution:
                 length=min(length,right-left)
                 temp-=nums[right]
                 left+=1
-        return length
+        return length if length!=float("inf") else 0
 
         
