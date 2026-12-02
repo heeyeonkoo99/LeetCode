@@ -1,16 +1,15 @@
 class Solution:
     def minSubArrayLen(self, target: int, nums: list[int]) -> int:
+        nums.sort()
         left=0
-        length=float("inf")
-        total=0
+        temp=0
+        length=0
         for right in range(len(nums)):
-            total+=nums[right]
-            while total>=target:
-                length=min(length,right-left+1)
-                total-=nums[left]
+            temp+=nums[right]
+            while temp>=target:
+                length=min(length,right-left)
+                temp-=nums[right]
                 left+=1
+        return length
 
-            
-
-
-        return length if length!=float("inf") else 0      
+        
