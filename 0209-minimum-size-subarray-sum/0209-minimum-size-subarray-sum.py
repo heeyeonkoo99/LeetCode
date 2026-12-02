@@ -3,7 +3,7 @@ class Solution:
         nums.sort()
         left=0
         temp=0
-        length=0
+        length=float("inf")
         for right in range(len(nums)):
             temp+=nums[right]
             while temp>=target:
