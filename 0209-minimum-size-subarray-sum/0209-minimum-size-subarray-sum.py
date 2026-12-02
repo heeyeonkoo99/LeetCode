@@ -7,7 +7,7 @@ class Solution:
         for right in range(len(nums)):
             temp+=nums[right]
             while temp>=target:
-                length=min(length,right-left)
+                length=min(length,right-left+1)
                 temp-=nums[right]
                 left+=1
         return length if length!=float("inf") else 0
