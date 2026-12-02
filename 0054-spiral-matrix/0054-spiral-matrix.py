@@ -12,7 +12,7 @@ class Solution:
                 res.append(matrix[i][right])
             right-=1
             if top<=bottom:
-                for j in range(right,right-1,-1):
+                for j in range(right,left-1,-1):
                     res.append(matrix[bottom][j])
                 bottom-=1
             if left<=right:
