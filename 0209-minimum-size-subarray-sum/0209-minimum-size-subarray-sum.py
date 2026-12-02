@@ -8,7 +8,7 @@ class Solution:
             temp+=nums[right]
             while temp>=target:
                 length=min(length,right-left+1)
-                temp-=nums[right]
+                temp-=nums[left]
                 left+=1
         return length if length!=float("inf") else 0
 
