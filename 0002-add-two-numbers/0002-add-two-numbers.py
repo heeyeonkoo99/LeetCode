@@ -19,6 +19,7 @@ class Solution:
                 l1=l1.next
             if l2:
                 l2=l2.next
+            curr=curr.next
         if left:
             curr.next=ListNode(left)
 
