@@ -6,5 +6,5 @@ class Solution:
         for i in strs:
             res["".join(sorted(i))].append(i)
 
-        return res.values()
+        return list(res.values())
         
