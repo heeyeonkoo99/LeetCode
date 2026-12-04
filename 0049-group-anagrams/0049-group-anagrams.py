@@ -1,9 +1,10 @@
+from collections import defaultdict
 class Solution:
     def groupAnagrams(self, strs: list[str]) -> list[list[str]]:
-        res=[]
-        d=defaultdict(list)
-        for s in  strs:
-            d["".join(sorted(s))].append(s)
+        res=defaultdict(list)
 
-        return list(d.values())
+        for i in strs:
+            res["".join(sorted(i))].append(i)
+
+        return res.values()
         
