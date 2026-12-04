@@ -7,6 +7,6 @@ class Solution:
                 return True
             temp.add(nums[i])
             if len(temp)>k:
-                temp.remove(nums[k-i])
+                temp.remove(nums[i-k])
         return False
         
