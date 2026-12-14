@@ -10,6 +10,9 @@ class Node:
 
 class Solution:
     def connect(self, root: 'Node') -> 'Node':
+        if not root:
+            return None
+
         q=deque([root])
 
         while q:
@@ -22,6 +25,6 @@ class Solution:
                     q.append(node.left)
                 if node.right:
                     q.append(node.right)
-        return node
+        return root
 
         
