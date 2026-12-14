@@ -11,5 +11,8 @@ class Solution:
                 return True
             if not left or not right:
                 return False
-            return check(left.right,right.left) and check(left.left, right.right)
+            if left.val==right.val:
+
+                return check(left.right,right.left) and check(left.left, right.right)
+            return False
         return check(root.left,root.right)
