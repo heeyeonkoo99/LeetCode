@@ -9,10 +9,9 @@ class Solution:
         def check(left,node,right):
             if not node:
                 return True
-            if not (left<node.val<right):
+            if not (left <node.val<right):
                 return False
             left=check(left,node.left,node.val)
             right=check(node.val,node.right,right)
             return left and right
         return check(float("-inf"),root,float("inf"))
-        
