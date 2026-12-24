@@ -6,8 +6,8 @@
 #         self.right = right
 class Solution:
     def rightSideView(self, root: TreeNode | None) -> list[int]:
-        res=[]
         q=deque([root])
+        res=[]
         if not root:
             return []
         while q:
@@ -15,9 +15,11 @@ class Solution:
             for i in range(size):
                 node=q.popleft()
                 if i==size-1:
-                    res.append(node.val)
-                if node.left:
-                    q.append(node.left)
-                if node.right:
-                    q.append(node.right)
+                    res.append(node)
+            if node.left:
+                q.append(node.left)
+            if node.right:
+                q.append(node.right)
+
+        
         return res
