@@ -9,7 +9,7 @@ class Solution:
         res=[]
         def inorder(node):
             if not node:
-                return 
+                return None
             inorder(node.left)
             res.append(node.val)
             inorder(node.right)
