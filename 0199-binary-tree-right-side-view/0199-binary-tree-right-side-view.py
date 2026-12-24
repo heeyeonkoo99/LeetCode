@@ -15,7 +15,7 @@ class Solution:
             for i in range(size):
                 node=q.popleft()
                 if i==size-1:
-                    res.append(node)
+                    res.append(node.val)
             if node.left:
                 q.append(node.left)
             if node.right:
