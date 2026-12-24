@@ -12,13 +12,14 @@ class Solution:
         res=[]
         while q:
             size=len(q)
-            temp=0
+            temp=[]
             for i in range(size):
                 node=q.popleft()
-                temp+=node.val
+                temp.append(node.val)
                 if node.left:
                     q.append(node.left)
                 if node.right:
                     q.append(node.right)
-            res.append(temp/size)    
+            res.append(sum(temp)/size)
+             
         return res
