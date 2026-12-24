@@ -4,7 +4,6 @@
 #         self.val = val
 #         self.left = left
 #         self.right = right
-from collections import deque
 class Solution:
     def zigzagLevelOrder(self, root: TreeNode | None) -> list[list[int]]:
         if not root:
@@ -22,10 +21,9 @@ class Solution:
                     q.append(node.left)
                 if node.right:
                     q.append(node.right)
-            if not flag:
-                res.append(temp)
             if flag:
                 res.append(temp[::-1])
+            else:
+                res.append(temp)
             flag=not flag
         return res
-        
