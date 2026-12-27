@@ -15,11 +15,12 @@ class Solution:
                 if not dfs(a):
                     return False
             visited[node]=2
+            res.append(node)
             return True
         res=[]
         for i in range(numCourses):
             if not dfs(i):
-                return False
-            res.append(i)
+                return []
+            
         return res
         
