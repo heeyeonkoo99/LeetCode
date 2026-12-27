@@ -4,7 +4,6 @@ class Solution:
         for (a,b),v in zip(equations,values):
             graph[a][b]=v
             graph[b][a]=1/v
-        
         def dfs(start,end,visited):
             if start not in graph or end not in graph:
                 return -1.0
@@ -14,13 +13,12 @@ class Solution:
             for b,val in graph[start].items():
                 if b in visited:
                     continue
-           
                 temp=dfs(b,end,visited)
                 if temp!=-1.0:
                     return temp*val
             return -1.0
-
         res=[]
         for s,e in queries:
             res.append(dfs(s,e,set()))
         return res
+
