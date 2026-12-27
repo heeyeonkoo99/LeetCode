@@ -10,16 +10,18 @@ class Solution:
                 return False
             if visited[node]==2:
                 return True
-            visited[node]=1
 
+            visited[node]=1
             for a in graph[node]:
                 if not dfs(a):
                     return False
             visited[node]=2
             return True
-        
         for i in range(numCourses):
             if not dfs(i):
                 return False
         return True
+            
+            
+            
         
