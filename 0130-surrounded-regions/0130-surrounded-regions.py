@@ -8,17 +8,15 @@ class Solution:
         m,n=len(board),len(board[0])
         visited=[[False]*n for _ in range(m)]
         dirs=[[-1,0],[0,-1],[1,0],[0,1]]
+
         def dfs(i,j):
-            if 0>i or i>=m or 0>j or j>=n or visited[i][j] or board[i][j]!="O":
-                return
-         
-              
+            if i<0 or j<0 or i>=m or j>=n or board[i][j]!="O" or visited[i][j]:
+                return 
             board[i][j]="E"
-            
             visited[i][j]=True
             for dx,dy in dirs:
-                nx,ny=dx+i,dy+j
-                dfs(nx,ny)
+                nx,ny=i+dx,j+dy
+                dfs(nx,ny) 
         for i in range(m):
             dfs(i,0)
             dfs(i,n-1)
@@ -27,10 +25,7 @@ class Solution:
             dfs(m-1,j)
         for i in range(m):
             for j in range(n):
-                
                 if board[i][j]=="E":
                     board[i][j]="O"
                 elif board[i][j]=="O":
                     board[i][j]="X"
-                
-
