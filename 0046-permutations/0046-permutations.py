@@ -2,10 +2,11 @@ class Solution:
     def permute(self, nums: list[int]) -> list[list[int]]:
         res=[]
         visited=[False]*len(nums)
+
         def dfs(path):
             if len(path)==len(nums):
                 res.append(path[:])
-                return
+                return res
             for i in range(len(nums)):
                 if visited[i]:
                     continue
@@ -15,8 +16,4 @@ class Solution:
                 path.pop()
                 visited[i]=False
         dfs([])
-
-            
-            
         return res
-        
