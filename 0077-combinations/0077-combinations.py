@@ -6,10 +6,10 @@ class Solution:
                 res.append(path[:])
                 return res
             
-            for j in range(i+1,n+1):
+            for j in range(i,n+1):
                 path.append(j)
-                check(j,path)
+                check(j+1,path)
                 path.pop()
 
-        check(0,[])
+        check(1,[])
         return res
