@@ -1,16 +1,15 @@
 class Solution:
     def combine(self, n: int, k: int) -> list[list[int]]:
         res=[]
-        def dfs(start,path):
+        def check(i,path):
             if len(path)==k:
                 res.append(path[:])
-                return
-            for i in range(start,n+1):
-                path.append(i)
-                dfs(i+1,path)
+                return res
+            
+            for j in range(i+1,n+1):
+                path.append(j)
+                check(j,path)
                 path.pop()
 
-        dfs(1,[])
-        return res 
-
-        
+        check(0,[])
+        return res
