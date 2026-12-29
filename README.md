@@ -235,6 +235,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0392-is-subsequence](https://github.com/heeyeonkoo99/LeetCode/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/heeyeonkoo99/LeetCode/tree/master/0394-decode-string) |
 | [0399-evaluate-division](https://github.com/heeyeonkoo99/LeetCode/tree/master/0399-evaluate-division) |
+| [0408-valid-word-abbreviation](https://github.com/heeyeonkoo99/LeetCode/tree/master/0408-valid-word-abbreviation) |
 | [0409-longest-palindrome](https://github.com/heeyeonkoo99/LeetCode/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/heeyeonkoo99/LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [0433-minimum-genetic-mutation](https://github.com/heeyeonkoo99/LeetCode/tree/master/0433-minimum-genetic-mutation) |
@@ -342,6 +343,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0344-reverse-string](https://github.com/heeyeonkoo99/LeetCode/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/heeyeonkoo99/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/heeyeonkoo99/LeetCode/tree/master/0392-is-subsequence) |
+| [0408-valid-word-abbreviation](https://github.com/heeyeonkoo99/LeetCode/tree/master/0408-valid-word-abbreviation) |
 | [0567-permutation-in-string](https://github.com/heeyeonkoo99/LeetCode/tree/master/0567-permutation-in-string) |
 | [0658-find-k-closest-elements](https://github.com/heeyeonkoo99/LeetCode/tree/master/0658-find-k-closest-elements) |
 | [0680-valid-palindrome-ii](https://github.com/heeyeonkoo99/LeetCode/tree/master/0680-valid-palindrome-ii) |
