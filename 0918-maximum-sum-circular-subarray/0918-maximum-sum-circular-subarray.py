@@ -9,11 +9,9 @@ class Solution:
         for  i in nums[1:]:
             total+=i
             current_max=max(current_max+i,i)
-            max_sum=max(current_max,max_sum)
             current_min=min(current_min+i,i)
-            min_sum=min(current_min,min_sum)
-
+            max_sum=max(max_sum,current_max)
+            min_sum=min(min_sum, current_min)
         if max_sum<0:
             return max_sum
-        return max(total-min_sum,max_sum)
-        
+        return max(max_sum, total-min_sum) 
