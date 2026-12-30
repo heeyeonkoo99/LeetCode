@@ -16,7 +16,6 @@ class Solution:
         left=self.sortList(head)
         right=self.sortList(mid)
         return self.merge(left,right)
-
     def merge(self,l1,l2):
         dummy=ListNode(0)
         tail=dummy
@@ -31,4 +30,3 @@ class Solution:
         tail.next=l1 if l1 else l2
 
         return dummy.next
-   
