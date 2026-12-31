@@ -6,12 +6,12 @@ class Solution:
 
         while l<=r:
             mid=(l+r)//2
-            row,col=mid//col, mid%col
+            row,col=mid//n, mid%n
             if matrix[row][col]==target:
                 return True
             if matrix[row][col]<target:
-                l+=1
+                l=mid+1
             else:
-                r-=1
+                r=mid-1
         return False
         
