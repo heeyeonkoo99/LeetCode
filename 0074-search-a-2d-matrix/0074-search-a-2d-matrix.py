@@ -3,15 +3,15 @@ class Solution:
         m,n=len(matrix),len(matrix[0])
 
         l,r=0,m*n-1
+
         while l<=r:
             mid=(l+r)//2
-            row,col=divmod(mid,n)
+            row,col=mid//col, mid%col
             if matrix[row][col]==target:
                 return True
-            elif matrix[row][col]<target:
-                l=mid+1
+            if matrix[row][col]<target:
+                l+=1
             else:
-                r=mid-1
+                r-=1
         return False
-
         
